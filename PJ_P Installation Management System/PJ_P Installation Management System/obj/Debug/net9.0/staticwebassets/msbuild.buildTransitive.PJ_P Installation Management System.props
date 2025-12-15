@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\PJ_P Installation Management System.props" />
-</Project>
